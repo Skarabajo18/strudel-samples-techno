@@ -5,13 +5,13 @@
         "AmenBreak_Cut_03.wav",
         "AmenBreak_Cut_04.wav"
     ],
-    "amen_fuerte": [
+    "amenFuerte": [
         "AmenBreak_Cut_01_NoStab_Fortified.wav",
         "AmenBreak_Cut_02_Fortified.wav",
         "AmenBreak_Cut_03_Fortified.wav",
         "AmenBreak_Cut_04_Fortified.wav"
     ],
-    "amen_full": [
+    "amenFull": [
         "AmenBreak_Original_FullSample.wav"
     ]
 }
